@@ -1,0 +1,13 @@
+OPN Expense Splitter - A simple group expense tracker built on OPN Testnet.
+
+Users can:
+- Create expense groups
+- Add shared expenses (rent, food, trips, etc.)
+- Automatically calculate who owes who
+- Keep transparent records on-chain
+
+Perfect for friends, family, roommates, or small teams.
+
+This is my second project on OPN Chain as a beginner builder.
+
+Contract Address: 0x191d1546A97449608553c5EBdE1df3d53474467C
